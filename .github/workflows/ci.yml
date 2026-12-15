@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara707
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara707 demo
+          ./bin/ara707 grafico /tmp/ara707-grafico.svg
+          diff assets/grafico.svg /tmp/ara707-grafico.svg
+          ./bin/ara707 analisar exemplo/pagina.html
+          ./bin/ara707 robots exemplo/robots.txt /admin/painel
+          ./bin/ara707 sitemap exemplo/sitemap.xml
