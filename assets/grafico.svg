@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#0b1d33"/>
+<polygon points="118,92 760,20 760,190" fill="#ffd97a" opacity="0.20"/>
+<rect y="360" width="820" height="100" fill="#123a5c"/>
+<path d="M20 385 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M88 407 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M156 429 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M224 385 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M292 407 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M360 429 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M428 385 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M496 407 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M564 429 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M632 385 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M700 407 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<path d="M768 429 q14 -8 28 0 q14 8 28 0" stroke="#7fb6d9" fill="none" stroke-width="2"/>
+<polygon points="92,360 104,130 132,130 144,360" fill="#f4ead8"/>
+<polygon points="98,300 138,300 141,360 95,360" fill="#c8433c"/>
+<polygon points="101,215 135,215 137,258 99,258" fill="#c8433c"/>
+<rect x="100" y="104" width="36" height="28" fill="#2b2b2b"/>
+<circle cx="118" cy="118" r="10" fill="#ffd97a"/>
+<polygon points="94,104 142,104 118,78" fill="#c8433c"/>
+<text x="118" y="410" text-anchor="middle" font-family="monospace" font-size="26" fill="#ffd97a">97/100</text>
+<text x="230" y="52" font-family="monospace" font-size="20" fill="#f4ead8">ARA 707 · SEO Técnico — checagens da demo</text>
+<text x="230" y="88" font-family="monospace" font-size="12" fill="#cfe3f2">title</text>
+<rect x="230" y="92" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="92" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="101" font-family="monospace" font-size="12" fill="#f4ead8">10/10</text>
+<text x="230" y="122" font-family="monospace" font-size="12" fill="#cfe3f2">meta description</text>
+<rect x="230" y="126" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="126" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="135" font-family="monospace" font-size="12" fill="#f4ead8">10/10</text>
+<text x="230" y="156" font-family="monospace" font-size="12" fill="#cfe3f2">canonical</text>
+<rect x="230" y="160" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="160" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="169" font-family="monospace" font-size="12" fill="#f4ead8">8/8</text>
+<text x="230" y="190" font-family="monospace" font-size="12" fill="#cfe3f2">meta robots</text>
+<rect x="230" y="194" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="194" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="203" font-family="monospace" font-size="12" fill="#f4ead8">6/6</text>
+<text x="230" y="224" font-family="monospace" font-size="12" fill="#cfe3f2">h1 único</text>
+<rect x="230" y="228" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="228" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="237" font-family="monospace" font-size="12" fill="#f4ead8">10/10</text>
+<text x="230" y="258" font-family="monospace" font-size="12" fill="#cfe3f2">estrutura h2</text>
+<rect x="230" y="262" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="262" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="271" font-family="monospace" font-size="12" fill="#f4ead8">4/4</text>
+<text x="230" y="292" font-family="monospace" font-size="12" fill="#cfe3f2">alt nas imagens</text>
+<rect x="230" y="296" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="296" width="93" height="10" fill="#ffd97a"/>
+<text x="388" y="305" font-family="monospace" font-size="12" fill="#f4ead8">5/8</text>
+<text x="230" y="326" font-family="monospace" font-size="12" fill="#cfe3f2">lang</text>
+<rect x="230" y="330" width="150" height="10" fill="#1d3d5c"/>
+<rect x="230" y="330" width="150" height="10" fill="#5fc98a"/>
+<text x="388" y="339" font-family="monospace" font-size="12" fill="#f4ead8">6/6</text>
+<text x="530" y="88" font-family="monospace" font-size="12" fill="#cfe3f2">charset</text>
+<rect x="530" y="92" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="92" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="101" font-family="monospace" font-size="12" fill="#f4ead8">6/6</text>
+<text x="530" y="122" font-family="monospace" font-size="12" fill="#cfe3f2">viewport</text>
+<rect x="530" y="126" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="126" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="135" font-family="monospace" font-size="12" fill="#f4ead8">6/6</text>
+<text x="530" y="156" font-family="monospace" font-size="12" fill="#cfe3f2">open graph</text>
+<rect x="530" y="160" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="160" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="169" font-family="monospace" font-size="12" fill="#f4ead8">8/8</text>
+<text x="530" y="190" font-family="monospace" font-size="12" fill="#cfe3f2">json-ld</text>
+<rect x="530" y="194" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="194" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="203" font-family="monospace" font-size="12" fill="#f4ead8">6/6</text>
+<text x="530" y="224" font-family="monospace" font-size="12" fill="#cfe3f2">hreflang</text>
+<rect x="530" y="228" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="228" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="237" font-family="monospace" font-size="12" fill="#f4ead8">4/4</text>
+<text x="530" y="258" font-family="monospace" font-size="12" fill="#cfe3f2">conteúdo</text>
+<rect x="530" y="262" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="262" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="271" font-family="monospace" font-size="12" fill="#f4ead8">4/4</text>
+<text x="530" y="292" font-family="monospace" font-size="12" fill="#cfe3f2">links internos</text>
+<rect x="530" y="296" width="150" height="10" fill="#1d3d5c"/>
+<rect x="530" y="296" width="150" height="10" fill="#5fc98a"/>
+<text x="688" y="305" font-family="monospace" font-size="12" fill="#f4ead8">4/4</text>
+</svg>
