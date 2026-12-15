@@ -1,0 +1,13 @@
+# robots.txt de exemplo — Farol & Maré (fictício)
+User-agent: *
+Disallow: /admin/
+Allow: /admin/publico
+Disallow: /carrinho
+Disallow: /busca?
+Crawl-delay: 5
+
+User-agent: Googlebot
+Disallow: /busca
+Allow: /busca/ajuda
+
+Sitemap: https://farolmare.example.br/sitemap.xml
